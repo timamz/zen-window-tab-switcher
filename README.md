@@ -8,11 +8,17 @@ A tabs-only Ctrl+Tab grid that stays inside the Zen Browser window. Wider window
 
 Experimental browser-chrome mod. The JavaScript hooks into Zen’s existing Ctrl+Tab controller to preserve the browser’s most-recently-used ordering and selection behavior. The grid is an element inside the browser window, so it does not depend on positioning a native popup over the desktop.
 
-The source is compatible with a trusted, privileged browser-chrome loader that supplies Gecko’s `Services` global and registers the script before browser-window startup. Opt-in requires `zen.windowTabSwitcher.enabled` and Zen’s recently-used Ctrl+Tab mode (`browser.ctrlTab.sortByRecentlyUsed`). This repository does not include a loader and does not change application signing, browser security settings, or OS permissions. A regular Zen Mods Registry theme or standard browser extension cannot load this browser-chrome JavaScript.
+## Install through Sine
+
+This package is for Zen installations that **already have [Sine](https://github.com/CosmoCreeper/Sine)**. Open **Settings → Sine Mods**, paste `https://github.com/timamz/zen-window-tab-switcher` into the repository field, and choose **Install**. Sine's trust policy governs third-party JavaScript; this repository does not change it. This package is not listed in the Sine Store and cannot be loaded by stock Zen's CSS-only Mods registry.
+
+Zen’s **Ctrl+Tab cycles through tabs in recently used order** setting must be on. The mod preserves that setting and honors the screen-reader opt-out. The Sine checkbox enables the switcher by default; disabling it restores the native switcher. No system settings or application files are edited by the mod.
+
+The standalone `zen-window-tab-switcher.cfg` is retained for existing trusted browser-chrome setups. It is not needed for Sine.
 
 ## Verified behavior
 
-Tested in disposable profiles on macOS with Zen 1.25b and 1.25.1b. Ctrl held across three Tab presses moves the highlight through the two-row grid; releasing Ctrl activates the highlighted tab. A 650 × 550 window uses three columns; the keyboard selection wraps and Escape leaves the active tab unchanged. The screenshot uses synthetic test tabs.
+Tested in disposable profiles on macOS with Zen 1.25b and 1.25.1b. Ctrl held across three Tab presses moves the highlight through the two-row grid; releasing Ctrl activates the highlighted tab. A 650 × 550 window uses three columns; the keyboard selection wraps and Escape leaves the active tab unchanged. The screenshot uses synthetic test tabs. The Sine entry script was additionally tested in a disposable Zen 1.24.3b profile with a test unload hook: it can attach, cycle, select, unload, and re-enable. Full installation via the Sine UI was not part of the test.
 
 ## License
 

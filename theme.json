@@ -1,0 +1,28 @@
+{
+  "id": "zen-window-tab-switcher",
+  "name": "Window Tab Switcher",
+  "description": "A tabs-only Ctrl+Tab grid that stays inside the Zen window.",
+  "author": "timamz",
+  "version": "0.2.0",
+  "homepage": "https://github.com/timamz/zen-window-tab-switcher",
+  "readme": "https://raw.githubusercontent.com/timamz/zen-window-tab-switcher/main/README.md",
+  "image": "https://raw.githubusercontent.com/timamz/zen-window-tab-switcher/main/preview.png",
+  "fork": [
+    "zen"
+  ],
+  "tags": [
+    "chrome",
+    "tabs",
+    "keyboard"
+  ],
+  "supportsUnload": true,
+  "scripts": {
+    "zen-window-tab-switcher.uc.js": {
+      "include": [
+        "chrome://browser/content/browser.xhtml"
+      ]
+    }
+  },
+  "preferences": "preferences.json",
+  "license": "MIT"
+}

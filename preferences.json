@@ -1,0 +1,8 @@
+[
+  {
+    "property": "zen.windowTabSwitcher.enabled",
+    "label": "Enable the window tab switcher",
+    "type": "checkbox",
+    "defaultValue": true
+  }
+]
