@@ -12,7 +12,7 @@ The source is compatible with a trusted, privileged browser-chrome loader that s
 
 ## Verified behavior
 
-Tested in a disposable profile on macOS with Zen 1.25.1b. Ctrl held across three Tab presses moves the highlight through the two-row grid; releasing Ctrl activates the highlighted tab. A 650 × 550 window uses three columns; the keyboard selection wraps and Escape leaves the active tab unchanged. The screenshot uses synthetic test tabs.
+Tested in disposable profiles on macOS with Zen 1.25b and 1.25.1b. Ctrl held across three Tab presses moves the highlight through the two-row grid; releasing Ctrl activates the highlighted tab. A 650 × 550 window uses three columns; the keyboard selection wraps and Escape leaves the active tab unchanged. The screenshot uses synthetic test tabs.
 
 ## License
 
